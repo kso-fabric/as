@@ -9,32 +9,25 @@
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
     <groupId>cz.kso.fabric</groupId>
-    <artifactId>as</artifactId>
+    <artifactId>as-parent</artifactId>
     <version>${revision}</version>
-    <name>as</name>
-    <description>as</description>
+    <packaging>pom</packaging>
 
     <properties>
         <revision>0.1.0</revision>
         <java.version>25</java.version>
+        <openapi-generator.version>7.26.0</openapi-generator.version>
+        <flatten-maven-plugin.version>1.7.3</flatten-maven-plugin.version>
+
+        <api.path>api/asapi.yaml</api.path>
+        <server.package>cz.kso.fabric.as.api</server.package>
+        <client.package>cz.kso.fabric.as.client</client.package>
+        <client.name>Storage API</client.name>
     </properties>
 
     <modules>
         <module>as-server</module>
     </modules>
-
-    <dependencies>
-        <dependency>
-            <groupId>org.springframework.boot</groupId>
-            <artifactId>spring-boot-starter</artifactId>
-        </dependency>
-
-        <dependency>
-            <groupId>org.springframework.boot</groupId>
-            <artifactId>spring-boot-starter-test</artifactId>
-            <scope>test</scope>
-        </dependency>
-    </dependencies>
 
     <build>
         <plugins>
